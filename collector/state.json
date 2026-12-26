@@ -1,9 +1,9 @@
 {
   "trackedIds": [],
-  "lastResetDate": "2026-12-25",
-  "dailyRequests": 14,
+  "lastResetDate": "2026-12-26",
+  "dailyRequests": 2,
   "previousLiveIds": [],
-  "lastLiveRun": "2026-12-25T23:50:22.411Z",
+  "lastLiveRun": "2026-12-26T05:35:04.117Z",
   "processedMatchIds": {},
-  "lastUpcomingRun": "2026-12-25T23:50:19.655Z"
+  "lastUpcomingRun": "2026-12-26T05:35:00.720Z"
 }
